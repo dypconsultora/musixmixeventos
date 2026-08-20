@@ -1,0 +1,23 @@
+# Basura de macOS
+.DS_Store
+._*
+
+# Config local de Claude Code (permisos de esta máquina, no del proyecto)
+.claude/
+
+# Material de trabajo: originales sin optimizar (~65 MB).
+# El sitio sirve las versiones WebP de assets/img/, que son las que se muestran.
+assets/_source/
+
+# Entornos y credenciales — nunca deben subir
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Dependencias y build (por si más adelante se suma un bundler)
+node_modules/
+dist/
+.cache/

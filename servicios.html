@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Servicios — Musicmix Eventos | Catering, DJ, ambientación y más</title>
+<meta name="description" content="Catering, organización integral, ambientación, DJ, sonido e iluminación, vajilla, barra libre, camareros, conducción y fotografía. Reservá tu fiesta 100% en cuotas.">
+<meta name="theme-color" content="#0B0A0C">
+<link rel="icon" href="assets/img/brand/cropped-cropped-Diseno-sin-titulo-1.png">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Servicios — Musicmix Eventos">
+<meta property="og:description" content="Todo lo necesario para tu fiesta, en un solo lugar.">
+<meta property="og:image" content="assets/img/serv-dj.webp">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+<!-- Tema guardado, aplicado antes del primer pintado para que no haya flash -->
+<script>
+(function(){
+  try{
+    var t = localStorage.getItem('mm-theme');
+    if(!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    if(t === 'light') document.documentElement.setAttribute('data-theme','light');
+  }catch(e){}
+})();
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Ir al contenido principal</a>
+
+<div class="curtain" aria-hidden="true">
+  <div class="curtain__panel"></div><div class="curtain__panel"></div><div class="curtain__panel"></div><div class="curtain__panel"></div><div class="curtain__panel"></div>
+</div>
+
+<header class="header">
+  <div class="shell shell--wide header__inner">
+    <a class="header__brand" href="index.html" aria-label="Musicmix Eventos — inicio">
+      <img src="assets/img/brand/logo-music.png" alt="Musicmix Eventos" width="300" height="124">
+    </a>
+    <nav class="nav" aria-label="Navegación principal">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html">Home</a></li>
+        <li><a class="nav__link" href="servicios.html" aria-current="page">Servicios</a></li>
+        <li><a class="nav__link" href="nosotros.html">Nosotros</a></li>
+        <li><a class="nav__link" href="salon.html">Salón</a></li>
+        <li><a class="nav__link" href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="Activar modo día">
+      <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.22 4.22l1.56 1.56M18.22 18.22l1.56 1.56M2.5 12h2.2M19.3 12h2.2M4.22 19.78l1.56-1.56M18.22 5.78l1.56-1.56"/></svg>
+      <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z"/></svg>
+    </button>
+
+    <a class="btn btn--gold header__cta" href="https://api.whatsapp.com/send?phone=5491168011217" target="_blank" rel="noopener">Reservar ahora</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú">
+      <span class="burger__box"><span class="burger__bar"></span><span class="burger__bar"></span></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu-movil" aria-hidden="true">
+  <div class="shell">
+    <ul class="menu__list">
+      <li class="menu__item"><a class="menu__link" href="index.html"><span class="menu__num">01</span>Home</a></li>
+      <li class="menu__item"><a class="menu__link" href="servicios.html"><span class="menu__num">02</span>Servicios</a></li>
+      <li class="menu__item"><a class="menu__link" href="nosotros.html"><span class="menu__num">03</span>Nosotros</a></li>
+      <li class="menu__item"><a class="menu__link" href="salon.html"><span class="menu__num">04</span>Salón</a></li>
+      <li class="menu__item"><a class="menu__link" href="contacto.html"><span class="menu__num">05</span>Contacto</a></li>
+    </ul>
+    <div class="menu__foot">
+      <p class="menu__meta">
+        Eduardo Arana 750, Monte Grande<br>
+        <a href="tel:+541168011217">+54 11 6801-1217</a> · <a href="tel:+541149725007">+54 11 4972-5007</a>
+      </p>
+      <button class="theme-toggle theme-toggle--wide" type="button" data-theme-toggle aria-label="Activar modo día">
+        <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.22 4.22l1.56 1.56M18.22 18.22l1.56 1.56M2.5 12h2.2M19.3 12h2.2M4.22 19.78l1.56-1.56M18.22 5.78l1.56-1.56"/></svg>
+        <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z"/></svg>
+        <span class="theme-toggle__label--day">Modo día</span>
+        <span class="theme-toggle__label--night">Modo noche</span>
+      </button>
+      <a class="btn btn--gold" href="https://api.whatsapp.com/send?phone=5491168011217" target="_blank" rel="noopener">Reservar ahora</a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ===================== CABECERA ===================== -->
+  <section class="pagehead">
+    <div class="pagehead__media">
+      <img src="assets/img/serv-dj.webp" alt="" width="1000" height="750" data-parallax="10" aria-hidden="true">
+    </div>
+    <div class="pagehead__scrim"></div>
+    <div class="shell shell--wide pagehead__inner">
+      <nav class="crumbs" aria-label="Miga de pan">
+        <a href="index.html">Home</a>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+        <span>Servicios</span>
+      </nav>
+      <h1 class="display display--xl">Servicios</h1>
+      <p class="lede" style="margin-top:1.5rem">
+        Salón, catering, DJ, fotografía y todo lo necesario para tu fiesta.
+        Armamos el evento completo o sumamos exactamente lo que te falta.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== TIPOS DE EVENTO ===================== -->
+  <section class="section">
+    <div class="shell">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Tipos de evento</p>
+        <h2 class="display display--l" data-reveal>Para cada motivo,<br>una producción distinta</h2>
+        <hr class="rule--brand" style="margin-top:1.75rem">
+      </div>
+
+      <div class="cards" data-reveal-group style="grid-template-columns:repeat(2,1fr)">
+
+        <article class="card" id="quince">
+          <div class="card__media">
+            <img src="assets/img/ev-15.webp" alt="Sector de fiesta de 15 con sillón de princesa, torta de varios pisos y luces magenta" width="1000" height="750" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Fiestas de 15 años</h3>
+            <p class="card__text">
+              «En Musicmix Eventos trabajamos para cumplir los sueños de cada quinceañera,
+              acompañándola en cada momento clave de una celebración inolvidable.»
+            </p>
+            <a class="card__link card__stretch" href="https://api.whatsapp.com/send?phone=5491168011217" target="_blank" rel="noopener">
+              Consultar disponibilidad
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="card" id="casamientos">
+          <div class="card__media">
+            <img src="assets/img/ev-casamiento.webp" alt="Pista de casamiento iluminada en dorado con papel picado suspendido" width="1000" height="750" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Casamientos</h3>
+            <p class="card__text">
+              «Nuestros especialistas en eventos trabajarán junto a los novios para planificar
+              cada detalle, logrando así un evento perfecto.»
+            </p>
+            <a class="card__link card__stretch" href="https://api.whatsapp.com/send?phone=5491168011217" target="_blank" rel="noopener">
+              Consultar disponibilidad
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="card" id="empresariales">
+          <div class="card__media">
+            <img src="assets/img/ev-empresarial.webp" alt="Salón montado para evento corporativo con escenario y luz fría" width="1000" height="750" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Eventos empresariales</h3>
+            <p class="card__text">
+              «Contamos con un equipo altamente calificado para llevar a cabo un evento corporativo
+              de primer nivel, ideal para presentaciones o encuentros empresariales.»
+            </p>
+            <a class="card__link card__stretch" href="https://api.whatsapp.com/send?phone=5491168011217" target="_blank" rel="noopener">
+              Consultar disponibilidad
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="card" id="sociales">
+          <div class="card__media">
+            <img src="assets/img/ev-social.webp" alt="Mesa familiar servida bajo luces cálidas colgantes" width="1000" height="750" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Eventos sociales</h3>
+            <p class="card__text">
+              «Nos destacamos por nuestra experiencia en la organización de todo tipo de eventos
+              sociales, como cumpleaños, agasajos, reuniones, bautismos, comuniones, festivales, etc.»
+            </p>
+            <a class="card__link card__stretch" href="https://api.whatsapp.com/send?phone=5491168011217" target="_blank" rel="noopener">
+              Consultar disponibilidad
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FINANCIACIÓN ===================== -->
+  <div class="marquee" data-speed="46" aria-hidden="true">
+    <div class="marquee__track">
+      <span class="marquee__item">Reservá tu fiesta 100% en cuotas</span>
+      <span class="marquee__item">Costos según cantidad de personas</span>
+      <span class="marquee__item">Consultanos sin cargo</span>
+    </div>
+  </div>
+
+  <!-- ===================== SERVICIOS ===================== -->
+  <section class="section" id="servicios">
+    <div class="shell">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Todo incluido</p>
+        <h2 class="display display--l" data-reveal>Algunos de los servicios<br>que brindamos</h2>
+        <p class="lede" style="margin-top:1.75rem" data-reveal>
+          Reservá tu fiesta <strong style="color:var(--gold-2);font-weight:600">100% en cuotas</strong>.
+          Consultá los costos dependiendo la cantidad de personas.
+        </p>
+      </div>
+
+      <div class="services" data-reveal-group>
+
+        <article class="service" id="catering">
+          <div class="service__thumb"><img src="assets/img/serv-catering.webp" alt="Plato gourmet emplatado" width="1000" height="750" loading="lazy"></div>
+          <div>
+            <h3 class="service__title">Servicio de catering</h3>
+            <p class="service__text">Catering a tu medida, con sabores que sorprenden y una presentación que impacta. Vos disfrutás el evento, nosotros nos encargamos del resto.</p>
+          </div>
+        </article>
+
+        <article class="service" id="organizador">
+          <div class="service__thumb"><img src="assets/img/serv-organizador.webp" alt="Escritorio de planificación de eventos" width="1000" height="750" loading="lazy"></div>
+          <div>
+            <h3 class="service__title">Organizador de eventos</h3>
+            <p class="service__text">Nos encargamos de cada detalle para que tu evento sea inolvidable. Diseño, planificación y coordinación con estilo y cero estrés.</p>
+          </div>
+        </article>
+
+        <article class="service" id="ambientacion">
+          <div class="service__thumb"><img src="assets/img/serv-ambientacion.webp" alt="Centro de mesa con flores y velas" width="1000" height="750" loading="lazy"></div>
+          <div>
+            <h3 class="service__title">Ambientación</h3>
+            <p class="service__text">Transformamos el espacio con ambientaciones que reflejan tu estilo y sorprenden a tus invitados. Luz, color y detalles que hacen la diferencia.</p>
+          </div>
+        </article>
+
+        <article class="service" id="dj">
+          <div class="service__thumb"><img src="assets/img/serv-dj.webp" alt="Cabina de DJ con haces de luz magenta" width="1000" height="750" loading="lazy"></div>
+          <div>
+            <h3 class="service__title">DJ, sonido e iluminación</h3>
+            <p class="service__text">DJ en vivo, sonido profesional e iluminación que marca el ritmo de tu fiesta. Creamos la atmósfera perfecta para que nadie se quede sentado.</p>
+          </div>
+        </article>
+
+        <article class="service" id="vajilla">
+          <div class="service__thumb"><img src="assets/img/serv-vajilla.webp" alt="Cubierto de mesa con cristalería y mantelería" width="1000" height="750" loading="lazy"></div>
+          <div>
+            <h3 class="service__title">Vajilla, mantelería y decoración</h3>
+            <p class="service__text">Cada mesa habla de tu estilo: vajilla elegante, mantelería cuidada y decoración a tono. Detalles que elevan la experiencia y hacen que todo luzca increíble.</p>
+          </div>
+        </article>
+
+        <article class="service" id="princesa">
+          <div class="service__thumb"><img src="assets/img/serv-princesa.webp" alt="Sillón de princesa junto a mesa espejada" width="1000" height="750" loading="lazy"></div>
+          <div>
+            <h3 class="service__title">Sillón de princesa y mesa espejada</h3>
+            <p class="service__text">Un rincón soñado con sillón de princesa y mesa espejada que roban todas las miradas. Ideal para fotos, momentos especiales y un toque de glamour.</p>
+          </div>
+        </article>
+
+        <article class="service" id="barra">
+          <div class="service__thumb"><img src="assets/img/serv-barra.webp" alt="Barra iluminada con botellas y trago preparado" width="1000" height="750" loading="lazy"></div>
+          <div>
+            <h3 class="service__title">Barra libre</h3>
+            <p class="service__text">Barra libre con una variedad de tragos y bebidas para que la fiesta no pare. Cócteles, bebidas premium y atención personalizada para que todos disfruten al máximo.</p>
+          </div>
+        </article>
+
+        <article class="service" id="camareros">
+          <div class="service__thumb"><img src="assets/img/serv-camareros.webp" alt="Bandeja con copas de champán en servicio de salón" width="1000" height="750" loading="lazy"></div>
+          <div>
+            <h3 class="service__title">Camareros y maître</h3>
+            <p class="service__text">Equipo profesional de camareros y maître, atentos a cada detalle para un servicio impecable. Cuidamos que cada invitado se sienta especial con atención rápida y personalizada.</p>
+          </div>
+        </article>
+
+        <article class="service" id="conduccion">
+          <div class="service__thumb"><img src="assets/img/serv-conduccion.webp" alt="Micrófono en escenario bajo un haz de luz cálida" width="1000" height="750" loading="lazy"></div>
+          <div>
+            <h3 class="service__title">Conducción de eventos</h3>
+            <p class="service__text">Animadores y maestros de ceremonia que mantienen la energía arriba y el evento en marcha. Conducción dinámica, profesional y con carisma para cada tipo de celebración.</p>
+          </div>
+        </article>
+
+        <article class="service" id="foto">
+          <div class="service__thumb"><img src="assets/img/serv-foto.webp" alt="Cámara profesional y aro de luz en una fiesta" width="1000" height="750" loading="lazy"></div>
+          <div>
+            <h3 class="service__title">Fotografía y video</h3>
+            <p class="service__text">Capturamos cada instante con fotos y videos que cuentan la historia de tu evento. Imágenes auténticas, emotivas y llenas de estilo para revivir tus mejores momentos.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BANDA CTA ===================== -->
+  <section class="band">
+    <div class="band__media">
+      <img src="assets/img/cta-band.webp" alt="" width="1920" height="823" loading="lazy" data-parallax="14" aria-hidden="true">
+    </div>
+    <div class="band__scrim"></div>
+    <div class="shell band__inner">
+      <p class="eyebrow eyebrow--center" data-reveal>Ante cualquier inquietud no dude en consultarnos</p>
+      <h2 class="display display--l" data-reveal>Armemos tu fiesta<br><em>a medida</em></h2>
+      <div style="display:flex;flex-wrap:wrap;gap:.85rem;justify-content:center" data-reveal>
+        <a class="btn btn--gold" href="https://api.whatsapp.com/send?phone=5491168011217" target="_blank" rel="noopener">Reservar ahora</a>
+        <a class="btn btn--ghost" href="salon.html">Ver el salón</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="shell shell--wide">
+    <div class="footer__grid">
+      <div>
+        <img class="footer__logo" src="assets/img/brand/logo-music.png" alt="Musicmix Eventos" width="300" height="124" loading="lazy">
+        <p class="footer__about">
+          Salón de eventos en Monte Grande. Personal, maquinaria y menaje propios para montar
+          tu fiesta acá o en el lugar que elijas.
+        </p>
+        <div class="socials">
+          <a class="social" href="https://www.instagram.com/musicmixeventos/" target="_blank" rel="noopener" aria-label="Instagram de Musicmix Eventos">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a class="social" href="https://www.facebook.com/musicmixeventos/" target="_blank" rel="noopener" aria-label="Facebook de Musicmix Eventos">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.25-1.5 1.55-1.5H16.7V4.6c-.29-.04-1.3-.13-2.47-.13-2.44 0-4.11 1.49-4.11 4.23v2.2H7.4V14h2.72v8z"/></svg>
+          </a>
+          <a class="social" href="https://api.whatsapp.com/send?phone=5491168011217" target="_blank" rel="noopener" aria-label="WhatsApp de Musicmix Eventos">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.05-1.32A10 10 0 1 0 12 2m0 1.8a8.2 8.2 0 1 1-4.2 15.24l-.3-.18-3 .78.8-2.92-.2-.31A8.2 8.2 0 0 1 12 3.8m-3.1 4c-.16 0-.42.06-.64.3-.22.24-.85.83-.85 2.02s.87 2.34.99 2.5c.12.16 1.7 2.7 4.17 3.68 2.05.81 2.47.65 2.92.6.44-.04 1.43-.58 1.63-1.15.2-.56.2-1.05.14-1.15-.06-.1-.22-.16-.46-.28-.24-.12-1.43-.7-1.65-.78-.22-.08-.38-.12-.54.12s-.62.78-.76.94c-.14.16-.28.18-.52.06-.24-.12-1.02-.37-1.94-1.19-.72-.64-1.2-1.42-1.34-1.66-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.53-1.3-.73-1.78-.19-.46-.38-.4-.53-.4z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="footer__title">Navegación</h3>
+        <ul class="footer__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="salon.html">Salón</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer__title">Eventos</h3>
+        <ul class="footer__list">
+          <li><a href="servicios.html#quince">Fiestas de 15</a></li>
+          <li><a href="servicios.html#casamientos">Casamientos</a></li>
+          <li><a href="servicios.html#empresariales">Empresariales</a></li>
+          <li><a href="servicios.html#sociales">Sociales</a></li>
+          <li><a href="servicios.html#servicios">Catering y más</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer__title">Contacto</h3>
+        <ul class="footer__list">
+          <li><a href="https://www.google.com/maps?q=Eduardo+Arana+750+B1842+Monte+Grande+Provincia+de+Buenos+Aires" target="_blank" rel="noopener">Eduardo Arana 750,<br>B1842 Monte Grande, Buenos Aires</a></li>
+          <li><a href="tel:+541168011217">+54 11 6801-1217</a></li>
+          <li><a href="tel:+541149725007">+54 11 4972-5007</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bar">
+      <span class="footer__brandbar" aria-hidden="true"></span>
+      <p class="footer__copy">© <span data-year>2026</span> Musicmix Eventos — Monte Grande, Buenos Aires.</p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://api.whatsapp.com/send?phone=5491168011217" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.05-1.32A10 10 0 1 0 12 2m0 1.8a8.2 8.2 0 1 1-4.2 15.24l-.3-.18-3 .78.8-2.92-.2-.31A8.2 8.2 0 0 1 12 3.8m-3.1 4c-.16 0-.42.06-.64.3-.22.24-.85.83-.85 2.02s.87 2.34.99 2.5c.12.16 1.7 2.7 4.17 3.68 2.05.81 2.47.65 2.92.6.44-.04 1.43-.58 1.63-1.15.2-.56.2-1.05.14-1.15-.06-.1-.22-.16-.46-.28-.24-.12-1.43-.7-1.65-.78-.22-.08-.38-.12-.54.12s-.62.78-.76.94c-.14.16-.28.18-.52.06-.24-.12-1.02-.37-1.94-1.19-.72-.64-1.2-1.42-1.34-1.66-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.53-1.3-.73-1.78-.19-.46-.38-.4-.53-.4z"/></svg>
+  <span>WhatsApp</span>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
