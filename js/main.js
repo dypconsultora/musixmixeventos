@@ -462,11 +462,11 @@
     });
   }
 
-  /* ------------------------------------------------- selector noche / día */
+  /* -------------------------------------------------- selector día / noche */
   function initTheme() {
     var root = document.documentElement;
     var meta = $('meta[name="theme-color"]');
-    var toggles = $$('[data-theme-toggle]');
+    var opciones = $$('[data-theme-option]');
 
     function current() {
       return root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
@@ -478,22 +478,20 @@
 
       if (meta) meta.setAttribute('content', theme === 'light' ? '#F7F4EF' : '#0B0A0C');
 
-      toggles.forEach(function (btn) {
-        btn.setAttribute('aria-label', theme === 'light' ? 'Activar modo noche' : 'Activar modo día');
-      });
+      /* Hay un selector en la barra y otro en el menú: se mantienen iguales. */
+      opciones.forEach(function (input) { input.checked = input.value === theme; });
 
       if (persist) {
         try { localStorage.setItem('mm-theme', theme); } catch (e) { /* modo privado */ }
       }
-      /* Cambian alturas de nada, pero sí colores calculados por ScrollTrigger. */
       if (window.ScrollTrigger) ScrollTrigger.refresh();
     }
 
     apply(current(), false);
 
-    toggles.forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        apply(current() === 'light' ? 'dark' : 'light', true);
+    opciones.forEach(function (input) {
+      input.addEventListener('change', function () {
+        if (input.checked) apply(input.value, true);
       });
     });
 

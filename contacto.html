@@ -51,10 +51,19 @@
         <li><a class="nav__link" href="contacto.html" aria-current="page">Contacto</a></li>
       </ul>
     </nav>
-    <button class="theme-toggle" type="button" data-theme-toggle aria-label="Activar modo día">
-      <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.22 4.22l1.56 1.56M18.22 18.22l1.56 1.56M2.5 12h2.2M19.3 12h2.2M4.22 19.78l1.56-1.56M18.22 5.78l1.56-1.56"/></svg>
-      <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z"/></svg>
-    </button>
+    <div class="theme-switch" role="radiogroup" aria-label="Tema del sitio">
+      <span class="theme-switch__knob" aria-hidden="true"></span>
+      <input class="theme-switch__input" type="radio" name="tema-barra" id="tema-barra-dia" value="light" data-theme-option>
+      <label class="theme-switch__opt theme-switch__opt--dia" for="tema-barra-dia">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.22 4.22l1.56 1.56M18.22 18.22l1.56 1.56M2.5 12h2.2M19.3 12h2.2M4.22 19.78l1.56-1.56M18.22 5.78l1.56-1.56"/></svg>
+        <span class="theme-switch__texto">Día</span>
+      </label>
+      <input class="theme-switch__input" type="radio" name="tema-barra" id="tema-barra-noche" value="dark" data-theme-option>
+      <label class="theme-switch__opt theme-switch__opt--noche" for="tema-barra-noche">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z"/></svg>
+        <span class="theme-switch__texto">Noche</span>
+      </label>
+    </div>
 
     <a class="btn btn--gold header__cta" href="https://api.whatsapp.com/send?phone=5491168011217" target="_blank" rel="noopener">Reservar ahora</a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú">
@@ -77,12 +86,19 @@
         Eduardo Arana 750, Monte Grande<br>
         <a href="tel:+541168011217">+54 11 6801-1217</a> · <a href="tel:+541149725007">+54 11 4972-5007</a>
       </p>
-      <button class="theme-toggle theme-toggle--wide" type="button" data-theme-toggle aria-label="Activar modo día">
-        <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.22 4.22l1.56 1.56M18.22 18.22l1.56 1.56M2.5 12h2.2M19.3 12h2.2M4.22 19.78l1.56-1.56M18.22 5.78l1.56-1.56"/></svg>
-        <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z"/></svg>
-        <span class="theme-toggle__label--day">Modo día</span>
-        <span class="theme-toggle__label--night">Modo noche</span>
-      </button>
+      <div class="theme-switch theme-switch--wide" role="radiogroup" aria-label="Tema del sitio">
+        <span class="theme-switch__knob" aria-hidden="true"></span>
+        <input class="theme-switch__input" type="radio" name="tema-menu" id="tema-menu-dia" value="light" data-theme-option>
+        <label class="theme-switch__opt theme-switch__opt--dia" for="tema-menu-dia">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.22 4.22l1.56 1.56M18.22 18.22l1.56 1.56M2.5 12h2.2M19.3 12h2.2M4.22 19.78l1.56-1.56M18.22 5.78l1.56-1.56"/></svg>
+          <span class="theme-switch__texto">Día</span>
+        </label>
+        <input class="theme-switch__input" type="radio" name="tema-menu" id="tema-menu-noche" value="dark" data-theme-option>
+        <label class="theme-switch__opt theme-switch__opt--noche" for="tema-menu-noche">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z"/></svg>
+          <span class="theme-switch__texto">Noche</span>
+        </label>
+      </div>
       <a class="btn btn--gold" href="https://api.whatsapp.com/send?phone=5491168011217" target="_blank" rel="noopener">Reservar ahora</a>
     </div>
   </div>

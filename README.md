@@ -63,7 +63,11 @@ y se pasó todo a voseo consistente; no se inventó ningún dato.
 
 ## Selector noche / día
 
-Botón en la barra (icono, en desktop) y dentro del menú con etiqueta (en mobile).
+Selector de dos posiciones con perilla deslizante: se ve de entrada en qué modo está
+y cuál es la otra opción. En la barra va compacto (solo iconos) y dentro del menú va
+ancho y con etiquetas. Son `input[type=radio]` reales dentro de un `role="radiogroup"`,
+así que las flechas del teclado funcionan sin código extra, y los dos selectores se
+mantienen sincronizados entre sí.
 
 - Arranca siguiendo `prefers-color-scheme` del sistema; si la persona elige, se guarda en
   `localStorage` (`mm-theme`) y esa elección manda de ahí en más.

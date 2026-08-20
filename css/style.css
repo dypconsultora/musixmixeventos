@@ -36,6 +36,7 @@
   --stroke-gold: rgba(216,178,94,.55);
   --grain:       .035;
   --on-accent:   #14100A;
+  --switch-on:   #14100A;
 
   --brand-grad: linear-gradient(90deg, var(--rose) 0%, var(--gold) 50%, var(--jade) 100%);
 
@@ -88,6 +89,8 @@
   --header-bg:   rgba(247,244,239,.88);
   --ghost-bd:    rgba(23,19,22,.22);
   --stroke-gold: rgba(138,103,37,.5);
+  /* Sobre el oro profundo del modo día el texto va claro. */
+  --switch-on:   #FFF8E8;
   --grain:       .02;
 }
 
@@ -116,6 +119,7 @@
   --jade:       #0F9D63;
   --ghost-bd:   rgba(255,255,255,.22);
   --stroke-gold: rgba(216,178,94,.55);
+  --switch-on:  #14100A;
   color: var(--paper);
 }
 
@@ -315,39 +319,67 @@ body::after{
 
 .header__cta{ flex:none; min-height:44px; padding:.7rem 1.4rem; font-size:.688rem; }
 
-/* ---------- 5b. Selector noche / día ---------- */
-.theme-toggle{
+/* ---------- 5b. Selector día / noche ---------- */
+/* Dos posiciones con perilla deslizante, no un botón que alterna: se ve de
+   entrada en qué modo está y cuál es la otra opción. Son radios de verdad,
+   así que las flechas del teclado funcionan solas. */
+.theme-switch{
   position:relative; flex:none;
-  width:46px; height:46px; border-radius:999px;
+  display:grid; grid-template-columns:1fr 1fr; align-items:stretch;
+  padding:3px; border-radius:999px;
   border:1px solid var(--line); background:var(--surface);
-  display:grid; place-items:center; color:var(--paper);
-  transition:border-color var(--fast) var(--ease), background var(--fast) var(--ease),
-             transform var(--fast) var(--ease);
 }
-.theme-toggle:hover{ border-color:var(--gold); background:var(--surface-2); }
-.theme-toggle:active{ transform:scale(.94); }
-.theme-toggle__icon{
-  grid-area:1 / 1; width:20px; height:20px;
-  transition:opacity var(--mid) var(--ease), transform var(--mid) var(--ease);
+.theme-switch__knob{
+  position:absolute; top:3px; bottom:3px; left:3px;
+  width:calc(50% - 3px);
+  border-radius:999px; background:var(--gold);
+  box-shadow:0 4px 14px -8px rgba(0,0,0,.6);
+  /* Por defecto el sitio es noche: la perilla arranca en la mitad derecha. */
+  transform:translateX(100%);
+  transition:transform var(--mid) var(--ease), background var(--mid) var(--ease);
 }
-/* El icono anuncia el modo al que se va, no el actual: sol = pasar a día. */
-.theme-toggle__icon--sun{ opacity:1; transform:rotate(0) scale(1); }
-.theme-toggle__icon--moon{ opacity:0; transform:rotate(-90deg) scale(.6); }
-:root[data-theme="light"] .theme-toggle__icon--sun{ opacity:0; transform:rotate(90deg) scale(.6); }
-:root[data-theme="light"] .theme-toggle__icon--moon{ opacity:1; transform:rotate(0) scale(1); }
+:root[data-theme="light"] .theme-switch__knob{ transform:translateX(0); }
 
-.theme-toggle--wide{
-  width:auto; height:auto; min-height:52px; padding:.85rem 1.5rem;
-  grid-auto-flow:column; gap:.7rem; justify-content:center;
-  font-size:.688rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase;
+.theme-switch__input{
+  position:absolute; width:1px; height:1px; opacity:0; pointer-events:none;
 }
-.theme-toggle--wide .theme-toggle__icon{ grid-area:auto; }
-.theme-toggle--wide .theme-toggle__icon--moon{ display:none; }
-:root[data-theme="light"] .theme-toggle--wide .theme-toggle__icon--moon{ display:block; }
-:root[data-theme="light"] .theme-toggle--wide .theme-toggle__icon--sun{ display:none; }
-.theme-toggle__label--night{ display:none; }
-:root[data-theme="light"] .theme-toggle__label--night{ display:inline; }
-:root[data-theme="light"] .theme-toggle__label--day{ display:none; }
+.theme-switch__opt{
+  position:relative; z-index:1;
+  display:grid; grid-auto-flow:column; place-items:center; gap:.5rem;
+  min-width:42px; height:36px; padding:0 .75rem;
+  border-radius:999px; cursor:pointer; color:var(--muted);
+  transition:color var(--mid) var(--ease);
+  -webkit-tap-highlight-color:transparent;
+}
+.theme-switch__opt svg{ width:17px; height:17px; }
+/* Inactiva: apagada, se aviva al pasar el mouse. */
+.theme-switch__opt:hover{ color:var(--paper); }
+
+/* Activa: está sobre la perilla dorada, así que no reacciona al hover.
+   En noche (por defecto) manda la derecha; en día, la izquierda. */
+.theme-switch__opt--noche,
+.theme-switch__opt--noche:hover{ color:var(--switch-on); }
+:root[data-theme="light"] .theme-switch__opt--noche{ color:var(--muted); }
+:root[data-theme="light"] .theme-switch__opt--noche:hover{ color:var(--paper); }
+:root[data-theme="light"] .theme-switch__opt--dia,
+:root[data-theme="light"] .theme-switch__opt--dia:hover{ color:var(--switch-on); }
+
+.theme-switch__input:focus-visible + .theme-switch__opt{
+  outline:2px solid var(--gold-2); outline-offset:2px;
+}
+
+/* El texto viaja siempre en el DOM para que el lector de pantalla lo anuncie;
+   en la versión compacta queda oculto y solo se ve el icono. */
+.theme-switch__texto{
+  font-size:.688rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase;
+}
+.theme-switch:not(.theme-switch--wide) .theme-switch__texto{
+  position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+  overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap;
+}
+
+.theme-switch--wide{ width:100%; }
+.theme-switch--wide .theme-switch__opt{ height:46px; padding:0 1rem; }
 
 /* Botón hamburguesa */
 .burger{
@@ -834,7 +866,7 @@ body::after{
   .nav{ display:none; }
   .header__cta{ display:none; }
   /* En mobile el selector vive dentro del menú, con etiqueta. */
-  .header .theme-toggle{ display:none; }
+  .header .theme-switch{ display:none; }
   .burger{ display:flex; }
   .cards{ grid-template-columns:repeat(2,1fr); }
   .values{ grid-template-columns:repeat(2,1fr); }
