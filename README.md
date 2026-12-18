@@ -42,16 +42,23 @@ y se pasó todo a voseo consistente; no se inventó ningún dato.
 | Redes | facebook.com/musicmixeventos · instagram.com/musicmixeventos |
 | Contadores | 2.300 eventos · 130 proveedores · 90 staff · 30.000 personas · 1 salón · 25 espacios |
 
-**Imágenes:** las 30 fotos del sitio son **fotos reales que mandó Pablo** (diciembre 2026),
+**Imágenes:** las 23 fotos del sitio son **fotos reales que mandó Pablo** (diciembre 2026),
 convertidas a WebP. Ya no queda ninguna imagen generada ni de archivo.
 
 - Nombradas por contenido (`hero-pista`, `barra`, `cabecera-15`, `pergola-verde`…) para que
   se entienda qué hay en cada una sin abrirlas.
 - Los originales quedan en `fotos musicmix/`, fuera del repo (los trae el `.gitignore`).
-- Quedaron afuera: una captura de pantalla de celular (tenía la barra de Android a la vista).
-- Cuatro fotos traen la marca de agua **BATY PROD** del fotógrafo: se usan solo dentro de la
-  galería, nunca en el hero, las tarjetas ni los íconos de servicio.
 - `assets/img/brand/logo-music.png` → logo original de la marca.
+
+De las 31 que llegaron se descartaron 8:
+
+| Foto | Motivo |
+|---|---|
+| 1 captura de pantalla | Se veía la barra de navegación de Android |
+| 4 con marca de agua | Llevaban el logo **BATY PROD** del fotógrafo |
+| Living | Colchoneta naranja en primer plano y equipos a la vista |
+| Frente con cartel | 43% de negro puro, el edificio no se leía |
+| Pista magenta | La humareda la dejaba lavada y sin contraste |
 
 ## Decisiones de diseño
 
