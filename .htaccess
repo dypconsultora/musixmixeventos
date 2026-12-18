@@ -1,0 +1,38 @@
+# =============================================================================
+# musicmixeventos.com.ar
+# El public_html es un clon del repositorio, así que junto al sitio conviven
+# archivos de desarrollo (README, scripts, .gitignore) que no son parte de la
+# web pública. Esto los deja fuera del alcance de los visitantes.
+#
+# Solo bloquea. No toca rutas, cabeceras ni nada de lo que el sitio sirve.
+# =============================================================================
+
+# Documentación, scripts y archivos de configuración o respaldo.
+<FilesMatch "\.(md|py|sh|ya?ml|toml|ini|log|bak|orig|sql|zip|tar|gz)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+# Archivos ocultos: .gitignore, .env, .htaccess y cualquier otro que empiece
+# con punto. No alcanza a /.well-known/, que no es un archivo y que la
+# renovación del certificado SSL necesita poder leer.
+<FilesMatch "^\.">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+# La carpeta .git completa, con su historial y la URL del repositorio.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule (^|/)\.git(/|$) - [F,L]
+</IfModule>
