@@ -23,9 +23,8 @@ salon.html        El salón, video, galería con lightbox
 contacto.html     Datos, mapa y formulario → WhatsApp
 css/style.css     Sistema de diseño completo (tokens, componentes, responsive)
 js/main.js        GSAP: telón, hero, parallax, reveals, contadores, menú, lightbox, form
-assets/img/       Imágenes servidas (WebP, ~1,6 MB en total)
+assets/img/       Imágenes servidas (WebP, ~4 MB en total)
 assets/video/     Recorrido del salón (video original del sitio)
-assets/_source/   Originales sin optimizar (PNG/JPG) por si hace falta reeditar
 ```
 
 ## De dónde sale cada cosa
@@ -43,13 +42,15 @@ y se pasó todo a voseo consistente; no se inventó ningún dato.
 | Redes | facebook.com/musicmixeventos · instagram.com/musicmixeventos |
 | Contadores | 2.300 eventos · 130 proveedores · 90 staff · 30.000 personas · 1 salón · 25 espacios |
 
-**Imágenes:**
+**Imágenes:** las 30 fotos del sitio son **fotos reales que mandó Pablo** (diciembre 2026),
+convertidas a WebP. Ya no queda ninguna imagen generada ni de archivo.
 
-- `assets/img/real-salon-monte-grande*.webp` → **fotos reales** del salón, descargadas del
-  sitio original y convertidas a WebP. Son las que se usan en la galería de `salon.html`.
-- El resto (`hero-salon`, `terraza`, `ev-*`, `serv-*`, `cta-band`) → **generadas con
-  Higgsfield** (modelo `soul_location`), dirigidas para que coincidan con el look real del
-  salón: cortinados blancos, esferas espejadas, luz magenta/violeta, mesas con moños.
+- Nombradas por contenido (`hero-pista`, `barra`, `cabecera-15`, `pergola-verde`…) para que
+  se entienda qué hay en cada una sin abrirlas.
+- Los originales quedan en `fotos musicmix/`, fuera del repo (los trae el `.gitignore`).
+- Quedaron afuera: una captura de pantalla de celular (tenía la barra de Android a la vista).
+- Cuatro fotos traen la marca de agua **BATY PROD** del fotógrafo: se usan solo dentro de la
+  galería, nunca en el hero, las tarjetas ni los íconos de servicio.
 - `assets/img/brand/logo-music.png` → logo original de la marca.
 
 ## Decisiones de diseño
@@ -112,3 +113,20 @@ recibirlo por mail, hay que sumar un endpoint (Formspree, Netlify Forms o un PHP
   precios. Los textos están escritos para que se puedan sumar sin rehacer nada.
 - El dominio original no tiene certificado SSL (`https://` da error). Conviene resolverlo
   antes de publicar.
+- **Derechos de imagen:** la galería muestra invitados y quinceañeras identificables. Las
+  mandó Pablo para el sitio, pero conviene que confirme que tiene permiso para publicarlas,
+  sobre todo tratándose de menores.
+- Los 2 videos que mandó quedaron sin usar: ver "Videos" más abajo.
+
+## Videos
+
+Pablo mandó dos clips que **no se usaron**, y la razón es de calidad, no de olvido:
+
+| Clip | Qué es | Por qué quedó afuera |
+|---|---|---|
+| 854×480, 4 s | Foto grupal de los invitados saludando | Cuatro segundos no alcanzan para un reproductor, y a 480p estirado se ve blando |
+| 480×854, 16 s | Recorrido del salón montado | Vertical y a 480p; el salón ya se recorre mejor en el video de 1280×720 y 62 s que ya está en `salon.html` |
+
+Las 30 fotos nuevas muestran el salón con mucho más detalle del que aportan esos clips.
+Sirven mejor para Instagram o estados que para la web. Si más adelante hay un recorrido
+filmado en horizontal y en alta, ese sí reemplaza al actual.

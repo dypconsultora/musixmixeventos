@@ -439,7 +439,10 @@ body::after{
 .hero__scrim{
   position:absolute; inset:0; z-index:1;
   background:
-    linear-gradient(180deg, rgba(11,10,12,.86) 0%, rgba(11,10,12,.25) 32%, rgba(11,10,12,.72) 74%, var(--ink) 100%),
+    /* Lateral: las fotos reales del salón son luminosas y el texto se perdía.
+       Esto le da base oscura a la columna de texto sea cual sea la foto. */
+    linear-gradient(100deg, rgba(11,10,12,.93) 0%, rgba(11,10,12,.78) 32%, rgba(11,10,12,.22) 60%, transparent 78%),
+    linear-gradient(180deg, rgba(11,10,12,.88) 0%, rgba(11,10,12,.35) 30%, rgba(11,10,12,.75) 74%, var(--ink) 100%),
     radial-gradient(115% 78% at 18% 92%, rgba(11,10,12,.9) 0%, transparent 62%);
 }
 .hero__inner{ position:relative; z-index:var(--z-content); width:100%; }
@@ -450,8 +453,7 @@ body::after{
 .hero__actions{ display:flex; flex-wrap:wrap; gap:.85rem; }
 
 .hero__scroll{
-  position:absolute; left:50%; bottom:1.75rem; z-index:var(--z-content);
-  transform:translateX(-50%);
+  position:absolute; right:clamp(1.5rem,4vw,3.5rem); bottom:1.75rem; z-index:var(--z-content);
   display:flex; flex-direction:column; align-items:center; gap:.65rem;
   font-size:.625rem; letter-spacing:.28em; text-transform:uppercase; color:var(--muted-2);
 }
@@ -812,7 +814,9 @@ body::after{
 .pagehead__media img{ width:100%; height:100%; object-fit:cover; will-change:transform; }
 .pagehead__scrim{
   position:absolute; inset:0; z-index:1;
-  background:linear-gradient(180deg,rgba(11,10,12,.9) 0%,rgba(11,10,12,.55) 45%,var(--ink) 100%);
+  background:
+    linear-gradient(100deg, rgba(11,10,12,.9) 0%, rgba(11,10,12,.65) 36%, rgba(11,10,12,.18) 64%, transparent 82%),
+    linear-gradient(180deg,rgba(11,10,12,.92) 0%,rgba(11,10,12,.6) 45%,var(--ink) 100%);
 }
 .pagehead__inner{ position:relative; z-index:2; }
 .crumbs{

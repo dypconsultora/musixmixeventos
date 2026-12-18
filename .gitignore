@@ -9,6 +9,9 @@
 # El sitio sirve las versiones WebP de assets/img/, que son las que se muestran.
 assets/_source/
 
+# Originales que mandó el cliente por WhatsApp (ya convertidos a WebP en assets/img/)
+fotos musicmix/
+
 # Entornos y credenciales — nunca deben subir
 .env
 .env.*
