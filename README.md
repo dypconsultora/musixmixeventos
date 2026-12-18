@@ -4,6 +4,38 @@ Reconstrucción completa de **musicmixeventos.com.ar** (salón de eventos, Eduar
 Monte Grande, Buenos Aires) como sitio estático multipágina, sin WordPress ni dependencias
 de build.
 
+## Deploy
+
+La web vive en **musicmixeventos.com.ar** (hosting compartido de Hostinger, usuario
+`u761525878`). El `public_html` es un clon de este repo, así que publicar es traer el commit:
+
+```bash
+git fetch origin main && git reset --hard origin/main
+```
+
+Después hay que **purgar la caché** del hosting (hPanel → Rendimiento → Vaciar caché, o la
+API). Sin eso el CDN sigue sirviendo lo viejo un rato.
+
+El remoto del servidor apunta a HTTPS, no a SSH: la clave de host de GitHub no estaba
+registrada y el `git fetch` por SSH fallaba. Como el repo es público, HTTPS alcanza.
+
+### Versionado de CSS y JS
+
+El hosting manda `cache-control: max-age=604800` (7 días) **sin revalidar**. Las imágenes no
+sufren esto porque cada una tiene su propio nombre, pero `style.css` y `main.js` mantienen la
+URL: quien ya visitó el sitio se quedaba con la versión vieja hasta una semana, aunque el
+servidor tuviera la nueva.
+
+Por eso las dos URLs llevan `?v=<hash del contenido>`. Si tocás el CSS o el JS, antes de
+commitear:
+
+```bash
+python3 version-assets.py
+```
+
+Reescribe los links de las 5 páginas con el hash nuevo. Si te lo olvidás, el cambio no le
+llega a quien ya entró al sitio.
+
 ## Cómo verlo
 
 ```bash
